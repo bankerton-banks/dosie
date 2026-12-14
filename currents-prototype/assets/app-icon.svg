@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fe8c6"/>
+      <stop offset="1" stop-color="#5fd9ad"/>
+    </linearGradient>
+    <radialGradient id="pill" cx=".38" cy=".32" r=".8">
+      <stop offset="0" stop-color="#ffd3ea"/>
+      <stop offset=".6" stop-color="#f6a9d1"/>
+      <stop offset="1" stop-color="#e88dbd"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" fill="url(#bg)"/>
+  <g class="pill">
+    <circle cx="60" cy="60" r="38" fill="url(#pill)"/>
+    <path d="M60 23v74" stroke="#d47aa9" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>
+    <ellipse cx="46" cy="40" rx="10" ry="6" fill="#fff" opacity=".35" transform="rotate(-30 46 40)"/>
+  </g>
+</svg>
